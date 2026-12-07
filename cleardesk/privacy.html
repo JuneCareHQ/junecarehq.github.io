@@ -22,6 +22,18 @@ figcaption { margin-top: 8px; color: var(--muted); font-size: 14px; }
 a { color: var(--accent); }
 footer { margin-top: 24px; color: var(--muted); font-size: 14px; text-align: center; }
 footer a { color: var(--muted); }
+.wide { max-width: 92rem; }
+.routes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin: 24px 0 0; }
+.routes section { border: 1px solid var(--line); border-radius: 10px; padding: 24px; }
+.routes h2 { margin-top: 0; }
+@media (max-width: 1000px) { .routes { grid-template-columns: 1fr; } }
+form label { display: block; margin: 0 0 16px; font-weight: 600; }
+form input[type=text], form input[type=tel] { display: block; width: 100%; max-width: 26rem; margin-top: 6px; padding: 12px 14px; font: inherit; border: 1px solid var(--line); border-radius: 8px; }
+form .agree { display: flex; gap: 12px; align-items: flex-start; font-weight: 400; font-size: 14px; max-width: 34rem; }
+form .agree input { margin-top: 4px; width: 18px; height: 18px; flex: none; }
+form .note { color: var(--muted); font-size: 14px; max-width: 34rem; }
+form button { padding: 12px 22px; font: inherit; font-weight: 600; color: #fff; background: var(--accent); border: 0; border-radius: 999px; cursor: pointer; }
+#said { margin: 12px 0 0; font-size: 14px; } #said.no { color: var(--accent); }
 </style>
 </head>
 <body>
@@ -29,7 +41,7 @@ footer a { color: var(--muted); }
   <main class="card">
     
 <h1>ClearDesk Privacy Policy</h1>
-<p class="lede">For the texts and calls ClearDesk sends its caregivers. Last updated December 4, 2026</p>
+<p class="lede">For the texts and calls ClearDesk sends its caregivers. Last updated December 7, 2026</p>
 
 <h2>What we collect</h2>
 <p>
